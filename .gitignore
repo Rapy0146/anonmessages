@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa*
+id_ed25519*
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pm2/
+
+# Data dumps / exports
+*.sql
+*.dump
+*.sqlite
+*.db
+*.tsv
+*.csv
+*.xlsx
+dump.rdb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.cursor/
+
+# Temp / cache
+tmp/
+.cache/
+*.tmp
+coverage/
